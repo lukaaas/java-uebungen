@@ -1,6 +1,6 @@
 # Übung 6: Kinosaal
 
-**Thema:** verschachtelte Schleifen, zweidimensionale Felder, Zeichen
+**Thema:** Verschachtelte Schleifen, zweidimensionale Felder, Zeichen
 
 Ein Kino will auf einen Blick sehen, welche Plätze noch frei sind. Die Reihen heißen A, B, C und so weiter, die Plätze sind ab 1 nummeriert.
 
