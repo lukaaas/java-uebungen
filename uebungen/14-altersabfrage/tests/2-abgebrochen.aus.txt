@@ -1,0 +1,4 @@
+Keine Zahl: 12,5
+Keine Zahl: elf
+Nicht zwischen 0 und 120: 121
+Abgebrochen
