@@ -12,6 +12,7 @@ Kleine Aufgaben aus dem Alltag, mit denen du die Grundlagen von Java übst. Zu j
 | 4 | [Parkautomat](uebungen/04-parkautomat) | Methoden, ganzzahlig rechnen, Felder |
 | 5 | [Sparziel](uebungen/05-sparziel) | `while`-Schleife, Bedingungen |
 | 6 | [Kinosaal](uebungen/06-kinosaal) | Verschachtelte Schleifen, zweidimensionale Felder |
+| 7 | [Handytastatur](uebungen/07-handytastatur) | Zeichen, `switch`, eigene Methode |
 
 ## So übst du
 
