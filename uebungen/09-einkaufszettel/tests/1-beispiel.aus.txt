@@ -1,0 +1,4 @@
+1 x Brot
+6 x Eier
+5 x Milch
+Produkte: 3
