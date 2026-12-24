@@ -1,0 +1,4 @@
+3
+fahrrad 45
+roller 12
+lastenrad 30

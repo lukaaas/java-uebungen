@@ -1,0 +1,4 @@
+fahrrad: 3,00 Euro
+roller: 3,28 Euro
+lastenrad: 5,50 Euro
+Summe: 11,78 Euro

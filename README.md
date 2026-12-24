@@ -16,6 +16,7 @@ Kleine Aufgaben aus dem Alltag, mit denen du die Grundlagen von Java übst. Zu j
 | 8 | [Vokabeltest](uebungen/08-vokabeltest) | Zeichenketten zerlegen und vergleichen |
 | 9 | [Einkaufszettel](uebungen/09-einkaufszettel) | `Map`, zusammenfassen und sortieren |
 | 10 | [Kaffeemaschine](uebungen/10-kaffeemaschine) | Klassen und Objekte |
+| 11 | [Fahrzeugverleih](uebungen/11-fahrzeugverleih) | Vererbung, abstrakte Klassen |
 
 ## So übst du
 
