@@ -1,0 +1,3 @@
+Haus = house
+Katze = cat
+1 von 3 richtig

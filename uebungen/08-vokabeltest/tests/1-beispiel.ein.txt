@@ -1,0 +1,4 @@
+3
+Hund;dog;Dog
+Haus;house;hose
+Katze;cat;
