@@ -8,6 +8,7 @@ Kleine Aufgaben aus dem Alltag, mit denen du die Grundlagen von Java übst. Zu j
 |---|---|---|
 | 1 | [Trinkgeld teilen](uebungen/01-trinkgeld) | Eingabe, Rechnen, Runden |
 | 2 | [Passwort prüfen](uebungen/02-passwort) | Zeichenketten, Schleifen, Bedingungen |
+| 3 | [Wie lang ist die Playlist?](uebungen/03-playlist) | Felder, Schleifen, Zeiten umrechnen |
 
 ## So übst du
 
