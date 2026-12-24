@@ -1,0 +1,3 @@
+2
+Baum;tree;  TREE
+Auto;car;car
