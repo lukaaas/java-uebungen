@@ -1,0 +1,45 @@
+# Java-Übungen für den Einstieg
+
+Kleine Aufgaben aus dem Alltag, mit denen du die Grundlagen von Java übst. Zu jeder Übung gibt es Tipps, eine erklärte Lösung und Beispiele, mit denen du dein Programm automatisch prüfen kannst.
+
+## Übungen
+
+| Nr. | Übung | Thema |
+|---|---|---|
+| 1 | [Trinkgeld teilen](uebungen/01-trinkgeld) | Eingabe, Rechnen, Runden |
+
+## So übst du
+
+Du brauchst Java 17 oder neuer. Ob es installiert ist, zeigt dir `java --version`.
+
+1. Lade das Projekt herunter und öffne den Ordner in einem Terminal.
+2. Lies die Aufgabe und schreibe deine Lösung, zum Beispiel in `Trinkgeld.java` im Hauptordner.
+3. Prüfe sie:
+
+   ```
+   java Pruefen.java 1 Trinkgeld.java
+   ```
+
+Das Programm startet deine Lösung mit mehreren Eingaben und zeigt dir, wo die Ausgabe abweicht:
+
+```
+01-trinkgeld (Trinkgeld.java)
+  ok      1-beispiel
+  FALSCH  2-genau
+    Eingabe:  7,00 | 10 | 1
+    Erwartet: Jede Person zahlt 7,70 Euro.
+    Bekommen: Jede Person zahlt 7,71 Euro.
+  ok      3-ohne-trinkgeld
+
+Noch nicht richtig: 1
+```
+
+Ohne Angaben prüft `java Pruefen.java` alle Musterlösungen.
+
+## Aufbau
+
+Jede Übung hat einen eigenen Ordner in `uebungen`:
+
+- `README.md` mit Aufgabe, Beispielen und Tipps
+- `loesung` mit der Musterlösung
+- `tests` mit Eingaben (`.ein.txt`) und den erwarteten Ausgaben (`.aus.txt`)
