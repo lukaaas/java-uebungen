@@ -1,0 +1,3 @@
+Fehlt: mindestens 10 Zeichen
+Fehlt: Buchstabe A-Z
+Fehlt: Ziffer
