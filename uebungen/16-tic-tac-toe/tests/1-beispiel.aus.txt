@@ -1,0 +1,5 @@
+Feld 5 ist belegt
+X X X
+. O .
+. . O
+X gewinnt

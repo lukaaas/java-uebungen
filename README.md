@@ -21,6 +21,7 @@ Kleine Aufgaben aus dem Alltag, mit denen du die Grundlagen von Java übst. Zu j
 | 13 | [Geburtstag](uebungen/13-geburtstag) | Mit Datum rechnen |
 | 14 | [Altersabfrage](uebungen/14-altersabfrage) | Ausnahmen abfangen |
 | 15 | [Treppe](uebungen/15-treppe) | Rekursion |
+| 16 | [Tic-Tac-Toe](uebungen/16-tic-tac-toe) | Zweidimensionale Felder, Methoden, alles zusammen |
 
 ## So übst du
 
