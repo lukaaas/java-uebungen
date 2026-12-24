@@ -14,6 +14,7 @@ Kleine Aufgaben aus dem Alltag, mit denen du die Grundlagen von Java übst. Zu j
 | 6 | [Kinosaal](uebungen/06-kinosaal) | Verschachtelte Schleifen, zweidimensionale Felder |
 | 7 | [Handytastatur](uebungen/07-handytastatur) | Zeichen, `switch`, eigene Methode |
 | 8 | [Vokabeltest](uebungen/08-vokabeltest) | Zeichenketten zerlegen und vergleichen |
+| 9 | [Einkaufszettel](uebungen/09-einkaufszettel) | `Map`, zusammenfassen und sortieren |
 
 ## So übst du
 
