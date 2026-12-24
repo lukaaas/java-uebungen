@@ -1,0 +1,7 @@
+6
+Ben 50
+Ida 70
+Max 50
+Pia 70
+Uli 70
+Zoe 20
