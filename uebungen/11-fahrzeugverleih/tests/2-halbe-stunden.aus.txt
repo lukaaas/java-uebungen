@@ -1,0 +1,5 @@
+fahrrad: 1,50 Euro
+fahrrad: 3,00 Euro
+fahrrad: 3,00 Euro
+fahrrad: 4,50 Euro
+Summe: 12,00 Euro

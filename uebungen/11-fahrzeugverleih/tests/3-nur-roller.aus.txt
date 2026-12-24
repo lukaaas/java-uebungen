@@ -1,0 +1,4 @@
+roller: 1,19 Euro
+roller: 1,95 Euro
+roller: 20,00 Euro
+Summe: 23,14 Euro
