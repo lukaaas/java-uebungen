@@ -20,6 +20,7 @@ Kleine Aufgaben aus dem Alltag, mit denen du die Grundlagen von Java übst. Zu j
 | 12 | [Bestenliste](uebungen/12-bestenliste) | Records, Listen sortieren |
 | 13 | [Geburtstag](uebungen/13-geburtstag) | Mit Datum rechnen |
 | 14 | [Altersabfrage](uebungen/14-altersabfrage) | Ausnahmen abfangen |
+| 15 | [Treppe](uebungen/15-treppe) | Rekursion |
 
 ## So übst du
 
