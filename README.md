@@ -10,6 +10,7 @@ Kleine Aufgaben aus dem Alltag, mit denen du die Grundlagen von Java übst. Zu j
 | 2 | [Passwort prüfen](uebungen/02-passwort) | Zeichenketten, Schleifen, Bedingungen |
 | 3 | [Wie lang ist die Playlist?](uebungen/03-playlist) | Felder, Schleifen, Zeiten umrechnen |
 | 4 | [Parkautomat](uebungen/04-parkautomat) | Methoden, ganzzahlig rechnen, Felder |
+| 5 | [Sparziel](uebungen/05-sparziel) | `while`-Schleife, Bedingungen |
 
 ## So übst du
 
