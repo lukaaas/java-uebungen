@@ -24,6 +24,7 @@ Du fängst gerade erst mit Java an? Beginne mit 1, 2, 5 und 7. Danach kannst du 
 | 14 | [Altersabfrage](uebungen/14-altersabfrage) | Ausnahmen abfangen | mittel |
 | 15 | [Treppe](uebungen/15-treppe) | Rekursion | schwer |
 | 16 | [Tic-Tac-Toe](uebungen/16-tic-tac-toe) | Zweidimensionale Felder, Methoden, alles zusammen | schwer |
+| 17 | [Geheimschrift](uebungen/17-geheimschrift) | Mit Zeichen rechnen, Rest mit `%` | mittel |
 
 ## So übst du
 
